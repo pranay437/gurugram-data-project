@@ -1,1 +1,0 @@
-# gurugram-data-project
